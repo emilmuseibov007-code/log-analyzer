@@ -1,0 +1,13 @@
+Log Analysis Report
+==============================
+Total lines analyzed: 12
+ERROR entries: 3
+WARNING entries: 3
+FAILED LOGIN entries: 2
+
+Top IP addresses:
+192.168.1.15 - 3 times
+10.0.0.5 - 3 times
+192.168.1.20 - 2 times
+192.168.1.10 - 1 times
+172.16.0.3 - 1 times

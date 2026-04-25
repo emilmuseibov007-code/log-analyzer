@@ -1,0 +1,12 @@
+2026-04-24 10:15:21 INFO User login successful from 192.168.1.10
+2026-04-24 10:17:03 WARNING Multiple failed login attempts from 192.168.1.15
+2026-04-24 10:18:44 ERROR Database connection lost on 10.0.0.5
+2026-04-24 10:20:11 INFO File uploaded by user from 172.16.0.3
+2026-04-24 10:21:07 FAILED LOGIN admin from 192.168.1.15
+2026-04-24 10:22:55 WARNING Suspicious activity detected from 10.0.0.8
+2026-04-24 10:24:30 ERROR Unauthorized access attempt from 192.168.1.20
+2026-04-24 10:25:41 INFO Service restarted on 10.0.0.5
+2026-04-24 10:27:19 FAILED LOGIN root from 192.168.1.15
+2026-04-24 10:29:02 WARNING Port scan detected from 172.16.0.9
+2026-04-24 10:30:48 ERROR Failed password validation from 192.168.1.20
+2026-04-24 10:32:10 INFO Scheduled backup completed on 10.0.0.5
